@@ -10,7 +10,7 @@ Speedia is a Manifest V3 browser extension (Chrome 121+, Firefox 128+) that adds
 - `npm run build` — wipes and rebuilds `dist/` (`build.mjs`). Load `dist/` as an unpacked extension (`chrome://extensions`) or temporary add-on (`about:debugging#/runtime/this-firefox`).
 - `npm run watch` — rebuild on change, including `static/` and popup/welcome HTML/CSS.
 - `npm run typecheck` — `tsc --noEmit`. No linter.
-- `npm test` — runs `scripts/test-tab-pip.mjs` (tab-switch PiP handler), `scripts/test-multisite.mjs`, `scripts/test-media-sites.mjs`, `scripts/test-inject-sites.mjs` and `scripts/test-update.mjs` (mock-based self-checks; the only automated tests). Otherwise typecheck + manual load in the browser is the verification.
+- `npm test` — runs `scripts/test-tab-pip.mjs` (tab-switch PiP handler), `scripts/test-esc-pip.mjs` (Esc closes PiP), `scripts/test-multisite.mjs`, `scripts/test-media-sites.mjs`, `scripts/test-inject-sites.mjs`, `scripts/test-update.mjs` and `scripts/test-ig-hover.mjs` (IG hover-pause block) (mock-based self-checks; the only automated tests). Otherwise typecheck + manual load in the browser is the verification.
 - `scripts/build.sh <full|store> <outdir>` — packaged editions (needs `jq`; `outdir` must not be `dist`).
 - `scripts/media/` — regenerates `docs/media/*` screenshots/GIFs from the real build (needs ffmpeg + Chrome; see its README).
 
