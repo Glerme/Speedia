@@ -10,8 +10,8 @@ tiver uma seção aqui; o texto dela vira as notas da release.
   em foco.
 - Instagram: o feed deixa de pausar o vídeo quando o mouse fica parado em cima. O patch de
   `HTMLMediaElement.prototype.pause` ignora esse `pause()` só em instagram.com, com o mouse dentro
-  do vídeo, ele ≥60% visível e sem clique/tecla do usuário nos últimos 500 ms; clique do usuário e
-  rolagem continuam pausando.
+  do vídeo (`pointermove` de mouse, não toque), ele ≥60% visível, nenhum outro vídeo tocando, a aba
+  visível e sem clique, tecla ou roda do mouse do usuário nos últimos 500 ms.
 
 ## 1.7.1 — 2026-10-21
 
