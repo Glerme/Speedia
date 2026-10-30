@@ -3,6 +3,12 @@
 Cada versão tem uma seção `## <versão> — <data>`. A release só é publicada se a versão da tag
 tiver uma seção aqui; o texto dela vira as notas da release.
 
+## 1.8.0 — 2026-10-30
+
+- Novo atalho editável "Fechar PiP" (padrão `Esc`): fecha o mini player ou o Picture-in-Picture nativo
+  e pausa o vídeo, igual ao botão X. Sem PiP aberto o `Esc` não é interceptado; só funciona com a aba
+  em foco.
+
 ## 1.7.1 — 2026-10-21
 
 - Aviso de nova versão na edição completa no Chrome (zip do GitHub, que não se atualiza sozinha):
