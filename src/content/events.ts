@@ -158,6 +158,18 @@ export function registerEvents() {
             toggleMute(target);
             return;
         }
+        if (action === 'closePip') {
+            // Só intercepta o Esc se houver algo a fechar; senão o site recebe a tecla.
+            if (state.pinned)
+                dismiss();
+            else if (document.pictureInPictureElement)
+                document.exitPictureInPicture().catch(() => { });
+            else
+                return;
+            e.preventDefault();
+            e.stopImmediatePropagation();
+            return;
+        }
         const fs = document.fullscreenElement;
         // Tela cheia do próprio site: não interfere.
         if (fs && !(fs instanceof HTMLVideoElement))
