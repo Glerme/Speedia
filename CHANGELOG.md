@@ -3,6 +3,13 @@
 Cada versão tem uma seção `## <versão> — <data>`. A release só é publicada se a versão da tag
 tiver uma seção aqui; o texto dela vira as notas da release.
 
+## 1.8.0 — 2026-10-30
+
+- Instagram: o feed deixa de pausar o vídeo quando o mouse fica parado em cima. O patch de
+  `HTMLMediaElement.prototype.pause` ignora esse `pause()` só em instagram.com, com o mouse dentro
+  do vídeo, ele ≥60% visível e sem clique/tecla do usuário nos últimos 500 ms; clique do usuário e
+  rolagem continuam pausando.
+
 ## 1.7.1 — 2026-10-21
 
 - Aviso de nova versão na edição completa no Chrome (zip do GitHub, que não se atualiza sozinha):

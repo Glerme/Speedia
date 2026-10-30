@@ -27,6 +27,7 @@
 - Auto PiP: um mini player aparece ao rolar a página além de um vídeo que está tocando com som.
 - PiP ao trocar de aba (opcional, só no Chrome): o vídeo que está tocando abre em Picture-in-Picture quando você muda de aba. O Chrome também exige liberar o site uma vez, pelo botão "Liberar este site" do popup.
 - Download de vídeos.
+- Feed do Instagram: o vídeo não pausa sozinho enquanto o mouse fica parado sobre ele (clicar ou rolar continua pausando).
 - Sempre ativo, com a mesma barra em todos os sites.
 - Atalhos de teclado configuráveis.
 - Tema claro, escuro ou automático, com cor principal personalizável.

@@ -27,6 +27,7 @@
 - Auto PiP: a mini player appears when you scroll past a video that is playing with sound.
 - PiP on tab switch (optional, Chrome only): the playing video opens in Picture-in-Picture when you switch tabs. Chrome also requires allowing the site once, using the popup's "Allow this site" button.
 - Video download.
+- Instagram feed: the video no longer pauses by itself while the mouse rests over it (clicking or scrolling still pauses).
 - Always active, with the same bar on every site.
 - Configurable keyboard shortcuts.
 - Light, dark or automatic theme, with a customizable main color.
