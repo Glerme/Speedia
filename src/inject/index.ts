@@ -233,8 +233,33 @@ type SpeediaXhr = XMLHttpRequest & { __speediaUrl?: string };
   // O content script marca o vídeo "preso" enquanto ele está fora da tela; nesse
   // período ignoramos o pause automático que o site dispara ao rolar a página.
   const origPause = HTMLMediaElement.prototype.pause;
+  // No feed do Instagram o site também pausa o vídeo quando o mouse fica parado em cima.
+  const isIG = /(^|\.)instagram\.com$/.test(window.location?.hostname ?? '');
+  let mouse: { x: number; y: number } | null = null;
+  let lastInput = 0;
+  if (isIG) {
+    const opts = { capture: true, passive: true };
+    addEventListener('pointermove', (e) => {
+      if (e.pointerType === 'mouse') mouse = { x: e.clientX, y: e.clientY };
+    }, opts);
+    // relatedTarget nulo = o mouse saiu da janela.
+    addEventListener('mouseout', (e) => { if (!e.relatedTarget) mouse = null; }, opts);
+    for (const t of ['pointerdown', 'click', 'keydown', 'wheel'])
+      addEventListener(t, (e) => { if (e.isTrusted) lastInput = performance.now(); }, opts);
+  }
+  // Mouse dentro do vídeo, >= 60% visível, sem input recente e sem outro vídeo tocando.
+  const hoverIdle = (v: HTMLVideoElement) => {
+    if (!mouse || document.hidden || performance.now() - lastInput < 500) return false;
+    for (const o of document.querySelectorAll('video')) if (o !== v && !o.paused) return false;
+    const r = v.getBoundingClientRect();
+    if (mouse.x < r.left || mouse.x > r.right || mouse.y < r.top || mouse.y > r.bottom) return false;
+    const w = Math.min(r.right, innerWidth) - Math.max(r.left, 0);
+    const h = Math.min(r.bottom, innerHeight) - Math.max(r.top, 0);
+    return w > 0 && h > 0 && (w * h) / (r.width * r.height) >= 0.6;
+  };
   HTMLMediaElement.prototype.pause = function (this: HTMLMediaElement) {
     if (this.dataset && this.dataset.speediaPin === '1') return;
+    if (isIG && this instanceof HTMLVideoElement && hoverIdle(this)) return;
     return Reflect.apply(origPause, this, arguments);
   };
 })();
