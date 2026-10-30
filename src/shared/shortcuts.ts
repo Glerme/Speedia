@@ -8,6 +8,7 @@ export const SPEEDIA_ACTIONS = [
   { id: 'speedUp', label: speediaMsg('actSpeedUpLabel'), hint: speediaMsg('actSpeedUpHint'), def: 'Shift+Period' },
   { id: 'speedDown', label: speediaMsg('actSpeedDownLabel'), hint: speediaMsg('actSpeedDownHint'), def: 'Shift+Comma' },
   { id: 'speedReset', label: speediaMsg('actSpeedResetLabel'), hint: speediaMsg('actSpeedResetHint'), def: 'Shift+Digit1' },
+  { id: 'closePip', label: speediaMsg('actClosePipLabel'), hint: speediaMsg('actClosePipHint'), def: 'Escape' },
 ] satisfies { id: string; label: string; hint: string; def: string }[];
 
 export function speediaDefaultShortcuts(): Record<string, string> {
