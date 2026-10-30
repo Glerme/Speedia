@@ -31,6 +31,14 @@
     "message": "On the video on screen",
     "description": "Dica do atalho de som."
   },
+  "actClosePipLabel": {
+    "message": "Close PiP",
+    "description": "Rótulo do atalho de fechar o PiP."
+  },
+  "actClosePipHint": {
+    "message": "Closes the mini player or picture-in-picture and pauses the video",
+    "description": "Dica do atalho de fechar o PiP."
+  },
   "actSpeedUpLabel": {
     "message": "Increase speed",
     "description": "Rótulo do atalho de aumentar velocidade."

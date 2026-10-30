@@ -5,6 +5,9 @@ tiver uma seção aqui; o texto dela vira as notas da release.
 
 ## 1.8.0 — 2026-10-30
 
+- Novo atalho editável "Fechar PiP" (padrão `Esc`): fecha o mini player ou o Picture-in-Picture nativo
+  e pausa o vídeo, igual ao botão X. Sem PiP aberto o `Esc` não é interceptado; só funciona com a aba
+  em foco.
 - Instagram: o feed deixa de pausar o vídeo quando o mouse fica parado em cima. O patch de
   `HTMLMediaElement.prototype.pause` ignora esse `pause()` só em instagram.com, com o mouse dentro
   do vídeo, ele ≥60% visível e sem clique/tecla do usuário nos últimos 500 ms; clique do usuário e

@@ -26,6 +26,7 @@
 - Botões de som e Picture-in-Picture na mesma barra.
 - Auto PiP: um mini player aparece ao rolar a página além de um vídeo que está tocando com som.
 - PiP ao trocar de aba (opcional, só no Chrome): o vídeo que está tocando abre em Picture-in-Picture quando você muda de aba. O Chrome também exige liberar o site uma vez, pelo botão "Liberar este site" do popup.
+- `Esc` fecha o mini player ou o Picture-in-Picture e pausa o vídeo (atalho editável; só com a aba em foco).
 - Download de vídeos.
 - Feed do Instagram: o vídeo não pausa sozinho enquanto o mouse fica parado sobre ele (clicar ou rolar continua pausando).
 - Sempre ativo, com a mesma barra em todos os sites.
@@ -95,6 +96,7 @@ Abra um vídeo no Instagram, X, TikTok, Facebook ou Reddit. A barra do Speedia a
 | --- | --- |
 | Tela cheia | `F` |
 | Ligar/desligar o som | `M` |
+| Fechar PiP | `Esc` |
 | Aumentar a velocidade | `Shift` + `.` |
 | Diminuir a velocidade | `Shift` + `,` |
 | Resetar a velocidade | `Shift` + `1` |
