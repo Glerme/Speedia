@@ -26,6 +26,7 @@
 - Mute and Picture-in-Picture buttons on the same bar.
 - Auto PiP: a mini player appears when you scroll past a video that is playing with sound.
 - PiP on tab switch (optional, Chrome only): the playing video opens in Picture-in-Picture when you switch tabs. Chrome also requires allowing the site once, using the popup's "Allow this site" button.
+- `Esc` closes the mini player or Picture-in-Picture and pauses the video (editable shortcut; only while the tab is focused).
 - Video download.
 - Always active, with the same bar on every site.
 - Configurable keyboard shortcuts.
@@ -94,6 +95,7 @@ Open a video on Instagram, X, TikTok, Facebook or Reddit. The Speedia bar appear
 | --- | --- |
 | Fullscreen | `F` |
 | Mute / unmute | `M` |
+| Close PiP | `Esc` |
 | Increase speed | `Shift` + `.` |
 | Decrease speed | `Shift` + `,` |
 | Reset speed | `Shift` + `1` |
