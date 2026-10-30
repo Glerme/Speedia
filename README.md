@@ -28,6 +28,7 @@
 - PiP on tab switch (optional, Chrome only): the playing video opens in Picture-in-Picture when you switch tabs. Chrome also requires allowing the site once, using the popup's "Allow this site" button.
 - `Esc` closes the mini player or Picture-in-Picture and pauses the video (editable shortcut; only while the tab is focused).
 - Video download.
+- Instagram feed: the video no longer pauses by itself while the mouse rests over it (only with a mouse, while it is the only playing video; clicks, keys and the wheel still pause).
 - Always active, with the same bar on every site.
 - Configurable keyboard shortcuts.
 - Light, dark or automatic theme, with a customizable main color.

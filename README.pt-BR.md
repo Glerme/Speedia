@@ -28,6 +28,7 @@
 - PiP ao trocar de aba (opcional, só no Chrome): o vídeo que está tocando abre em Picture-in-Picture quando você muda de aba. O Chrome também exige liberar o site uma vez, pelo botão "Liberar este site" do popup.
 - `Esc` fecha o mini player ou o Picture-in-Picture e pausa o vídeo (atalho editável; só com a aba em foco).
 - Download de vídeos.
+- Feed do Instagram: o vídeo não pausa sozinho enquanto o mouse fica parado sobre ele (só com mouse e se for o único vídeo tocando; clique, tecla e roda do mouse continuam pausando).
 - Sempre ativo, com a mesma barra em todos os sites.
 - Atalhos de teclado configuráveis.
 - Tema claro, escuro ou automático, com cor principal personalizável.
