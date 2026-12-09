@@ -4,6 +4,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Speedia is a Manifest V3 browser extension (Chrome 121+, Firefox 128+) that adds a speed bar, mute, PiP/mini player and video download to Instagram, X/Twitter, TikTok, Facebook and Reddit. TypeScript in `src/`, bundled by esbuild into `dist/`. Code comments, commit messages, CHANGELOG and scripts are written in Portuguese (pt-BR).
 
+## Project context
+
+- Linear: time Engineer, projeto "speedia"
+
 ## Commands
 
 - `npm ci` — install (only devDeps: esbuild, typescript, @types/chrome).
